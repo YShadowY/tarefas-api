@@ -1,0 +1,60 @@
+{
+  "info": {
+    "name": "tarefas-api",
+    "_postman_id": "f7e0b9a5-0b11-4f2b-8bcb-aaaa11112222",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Criar tarefa",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "url": { "raw": "http://localhost:8080/api/tarefas", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api","tarefas"] },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nome\": \"Trabalho de Web - CLEITON MACIEL DOS SANTOS (RU: 4714366)\",\n  \"dataEntrega\": \"2025-10-31\",\n  \"responsavel\": \"CLEITON MACIEL DOS SANTOS\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Listar tarefas",
+      "request": { "method": "GET", "url": "http://localhost:8080/api/tarefas" }
+    },
+    {
+      "name": "Buscar tarefa (id=1)",
+      "request": { "method": "GET", "url": "http://localhost:8080/api/tarefas/1" }
+    },
+    {
+      "name": "Atualizar tarefa (id=1)",
+      "request": {
+        "method": "PUT",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "url": "http://localhost:8080/api/tarefas/1",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nome\": \"Trabalho ATUALIZADO - CLEITON MACIEL DOS SANTOS (RU: 4714366)\",\n  \"dataEntrega\": \"2025-11-07\",\n  \"responsavel\": \"CLEITON MACIEL DOS SANTOS\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Remover tarefa (id=1)",
+      "request": { "method": "DELETE", "url": "http://localhost:8080/api/tarefas/1" }
+    },
+    {
+      "name": "Echo (debug)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "url": "http://localhost:8080/api/tarefas/echo",
+        "body": { "mode": "raw", "raw": "{ \"ok\": true, \"n\": 1 }" }
+      }
+    }
+  ]
+}

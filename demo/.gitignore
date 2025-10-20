@@ -1,0 +1,96 @@
+########################################################
+# Java / Maven
+########################################################
+# diretórios/artefatos de build
+target/
+**/target/
+*.class
+*.jar
+*.war
+*.ear
+
+# relatórios de testes / cobertura
+surefire-reports/
+failsafe-reports/
+target/surefire-reports/
+target/failsafe-reports/
+jacoco.exec
+*.exec
+.coverage/
+
+# logs temporários
+logs/
+spring.log
+*.log
+*.out
+*.tmp
+
+# dumps do JVM
+hs_err_pid*
+replay_pid*
+
+# fontes geradas
+**/generated-sources/
+generated/
+
+########################################################
+# IDEs
+########################################################
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Eclipse / STS
+.project
+.classpath
+.settings/
+.apt_generated/
+.factorypath
+.sts4-cache/
+
+# NetBeans
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# VS Code
+.vscode/
+.history/
+
+########################################################
+# Sistema Operacional
+########################################################
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+########################################################
+# Configs locais / segredos
+########################################################
+# variáveis de ambiente
+.env
+*.env
+
+# perfis locais (ex.: não compartilhar credenciais)
+application-local.properties
+application-*.yml
+
+# 👉 Se NÃO quiser versionar as credenciais do seu DB,
+#    descomente a linha abaixo para ignorar o application.properties:
+# application.properties
+
+########################################################
+# Ferramentas diversas
+########################################################
+# Maven Wrapper: normalmente é BOM manter os arquivos do wrapper
+# (mvnw, mvnw.cmd e .mvn/wrapper/**) versionados, então não ignore.
+# Se em algum momento gerar caches temporários do Maven:
+.mvn/timing.properties
